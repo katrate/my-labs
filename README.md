@@ -1,16 +1,39 @@
-# React + Vite
+# my-labs
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Experimental React + Vite playground.
 
-Currently, two official plugins are available:
+A personal frontend scratch space with interactive sections, hero scenes, project cards, and a few motion/cursor hooks. Less a product, more a place to try ideas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+- Hero and marquee sections.
+- Projects section.
+- About and contact sections.
+- Cursor/gesture-driven UI touches (gyroscope, magnetic hover, scroll reveal).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+- React + Vite.
+- TypeScript and JSX components.
+- Custom hooks for scroll/cursor/gesture behavior.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Get started
+
+```bash
+npm install
+npm run dev
+```
+
+Open the dev URL and poke around.
+
+## Project layout
+
+- `src/components/` — sections and UI pieces.
+- `src/hooks/` — reusable motion/cursor hooks.
+- `src/context/` — cursor context.
+- `src/styles/` — global styles.
+
+## Notes
+
+- This is a sandbox. Some code is exploratory and may be half-finished.
+- If a piece matures into something real, it probably deserves its own repo.
